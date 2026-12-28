@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "foratopo-mcp"
-version = "1.0.1"
+version = "1.0.2"
 description = "Foratopo mushroom foraging forecasts and paired phone map"
 requires-python = ">=3.10"
 dependencies = ["mcp>=1.12,<2"]
