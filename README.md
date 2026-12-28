@@ -48,6 +48,8 @@ For Cursor, copy a clean checkout of this repository to a new directory at `~/.c
 
 ## Local MCP server
 
+[View Foratopo on Glama](https://glama.ai/mcp/servers/askie/foratopo-agents) for directory details and quality checks as they become available. Live forecasts and map actions require a local connection to your own paired phone. Keep phone credentials out of hosted inspectors.
+
 With uv installed and the pairing variables inherited by your MCP client, set command to `uvx` and arguments to the following array.
 
 ```json
