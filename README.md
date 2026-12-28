@@ -63,3 +63,7 @@ Look up species, rank nearby public-land candidates, compare daily forecasts and
 用 Foratopo 比较附近林块的出菇预报，选好日期，在手机三维地图上查看推荐地点。比如「这周末哪天适合找牛肝菌？帮我把推荐的林块显示在地图上。」请先阅读[中文配对说明](skills/foratopo/README.md)。出发前请核实土地准入与采集规定，预报无法鉴定蘑菇或判断能否食用。
 
 [Foratopo](https://foratopo.com/) · [3D map](https://map.foratopo.com/) · agents@foratopo.com
+
+## Inspect the MCP container
+
+Build with `docker build -t foratopo:glama-check .`. With the Python MCP SDK installed, run `python tests/check_container.py` to check discovery of all five tools and rejection of an unpaired request. The test runs the server without network access. No phone or credentials are needed. Use the paired local client for live forecasts.
