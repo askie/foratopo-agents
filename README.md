@@ -1,5 +1,7 @@
 # Foratopo · Mushroom foraging with your AI agent
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-askie-foratopo-agents-062f342d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-askie-foratopo-agents-062f342d)
+
 **“Which day this weekend looks better for porcini? Show me the most promising forest patch within 40 km.”**
 
 [Foratopo](https://foratopo.com/) brings 3D terrain, forest habitats and up to 15 days of mushroom fruiting forecasts together on one map. This skill lets a local agent compare patches after rain, explain the timing and open the selected spot on your phone. Check local access and harvesting rules. Forecasts cannot identify mushrooms or determine edibility.
