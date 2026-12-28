@@ -38,7 +38,7 @@ Keep the token out of chat, logs and configuration files. Your agent may share c
 With uv installed and the pairing variables inherited by your MCP client, set command to `uvx` and arguments to the following array.
 
 ```json
-["--from", "git+https://github.com/askie/foratopo-agents.git@v1.0.0", "foratopo-mcp"]
+["--from", "git+https://github.com/askie/foratopo-agents.git@v1.0.1", "foratopo-mcp"]
 ```
 
 Look up species, rank nearby public-land candidates, compare daily forecasts and show a patch on the phone. The server runs locally over stdio. Results depend on region, app version, account access and forecast availability.
