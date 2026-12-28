@@ -1,0 +1,22 @@
+{
+  "name": "foratopo",
+  "version": "1.0.1",
+  "description": "Compare mushroom fruiting forecasts on the Foratopo 3D map.",
+  "homepage": "https://foratopo.com/",
+  "author": {
+    "name": "Foratopo",
+    "email": "agents@foratopo.com"
+  },
+  "license": "MIT",
+  "displayName": "Foratopo",
+  "repository": "https://github.com/askie/foratopo-agents",
+  "logo": "./.claude-plugin/icon.png",
+  "keywords": [
+    "foraging",
+    "mushrooms",
+    "forecasts",
+    "maps"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.cursor-plugin/mcp.json"
+}

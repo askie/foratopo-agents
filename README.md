@@ -26,6 +26,19 @@ export GUIJI_APP_TOKEN
 
 Keep the token out of chat, logs and configuration files. Your agent may share coordinates and query results with its model provider. Pair only with a trusted agent. Disable control when finished and run `unset GUIJI_APP_TOKEN GUIJI_APP_URL`. Pair again after restarting the app or resetting the token.
 
+## Gemini CLI and Cursor
+
+Both integrations include the foraging skill and the local MCP server. Install Git and [uv](https://docs.astral.sh/uv/) for the server. Start the client from your paired shell. If the client filters environment variables, allow only the two Foratopo variables for this server. Never put pairing credentials into the repository.
+
+For Gemini CLI, install from the main branch and verify the extension.
+
+```sh
+gemini extensions install https://github.com/askie/foratopo-agents --ref main
+gemini extensions list
+```
+
+For Cursor, copy a clean checkout of this repository to a new directory at `~/.cursor/plugins/local/foratopo` and restart Cursor. If you only need the skill, run `npx skills add askie/foratopo-agents --skill foratopo -a cursor` instead.
+
 ## Claude Code
 
 ```text
