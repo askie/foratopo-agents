@@ -1,0 +1,18 @@
+{
+  "name": "foratopo-agents",
+  "owner": {
+    "name": "Foratopo",
+    "email": "agents@foratopo.com"
+  },
+  "plugins": [
+    {
+      "name": "foratopo",
+      "source": "./",
+      "description": "Plan mushroom foraging trips and show forest patches on your paired phone.",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "description": "Foratopo mushroom foraging tools"
+  }
+}

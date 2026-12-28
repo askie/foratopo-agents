@@ -1,0 +1,11 @@
+{
+  "manifest_version": "0.4",
+  "name": "foratopo",
+  "display_name": "Foratopo",
+  "version": "1.0.0",
+  "author": {"name":"Foratopo","email":"agents@foratopo.com"},
+  "homepage":"https://foratopo.com/",
+  "description": "Compare mushroom fruiting forecasts on a paired phone. Launch the host with GUIJI_APP_URL and GUIJI_APP_TOKEN set.",
+  "server": {"type":"uv","entry_point":"skills/foratopo/scripts/foratopo_mcp.py"},
+  "license":"MIT"
+}

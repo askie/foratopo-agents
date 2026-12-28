@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foratopo-mcp"
+version = "1.0.0"
+description = "Foratopo mushroom foraging forecasts and paired phone map"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.12,<2"]
+
+[project.scripts]
+foratopo-mcp = "foratopo_mcp:main"
+
+[tool.setuptools]
+py-modules = ["foratopo_mcp", "guiji_app"]
+package-dir = {"" = "skills/foratopo/scripts"}
