@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "foratopo": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/askie/foratopo-agents.git@cf86932977cf7bce5e0da867711bec5870068d6c",
+        "foratopo-mcp"
+      ]
+    }
+  }
+}
